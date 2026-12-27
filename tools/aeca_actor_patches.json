@@ -1,0 +1,44 @@
+[
+ {
+  "file": "world/common/playablecharacter/globox/globox_luigi.act",
+  "old": "0000000f890e08fbcbe96702555ec63299c58dc5cbe96702d616f4997629c65bcbe967023b79ed4fb6fed4cecbe967025bfbc94cc33b0ccacbe967022caca64fb8ffff66cbe96702d0ee56ee7cef80d4cbe9670288778107fb87553dcbe96702cebb2123dfd4bcaccbe96702186df1fb57edc082cbe967029b0c60e0b7bf4489cbe96702c198de11e7b48228cbe9670283316f70df5e3f25cbe96702bdaac172915f6ca9cbe9670241ac3ce936ffebfbcbe9670259255055",
+  "new": "00000010bd16ce48e7caf546555ec632a62222c1e7caf546bb4e83f639e29f1ce7caf546918b4b681288481be7caf5466beebdf50b81e047e7caf546640c21eb98ee99f6e7caf54636211fea830022f8e7caf546b618debb64c995b7be3e6bfbce9835752cd62be6e7caf5468add28cb8f6a0dbbe7caf5467384dc4da6b60d39e7caf54643e5ee294816248fe7caf546cc2614295ae34103e7caf5467d8cead6c45fcff8e7caf54623c380e3962c218fe7caf5463fe3dd5f915f6ca934f71a6941ac3ce9",
+  "what": "Glob Plumber's own piece swaps and bone set (Switch list)"
+ },
+ {
+  "file": "world/common/playablecharacter/duck/duck_globox_luigi.act",
+  "old": "000000010000000100000000000000000000000000000000ffffffff0000000025470236ffffffff",
+  "new": "00000001000000010000000000000001be94d8d00b713d4cc33dc54f0000000000000000ffffffff0000000025470236ffffffff",
+  "what": "Glob Plumber duck: his one piece swap (Switch list)"
+ },
+ {
+  "file": "world/common/playablecharacter/globox/globox_splintercell.act",
+  "old": "0000000000000001000000010000000000000000",
+  "new": "0000000000000001000000000000000000000000",
+  "what": "bone-set switch off, as on Switch"
+ },
+ {
+  "file": "world/common/playablecharacter/duck/duck_globox_splinercell.act",
+  "old": "0000000000000001000000010000000000000000",
+  "new": "0000000000000001000000000000000000000000",
+  "what": "bone-set switch off, as on Switch"
+ },
+ {
+  "file": "world/common/playablecharacter/duck/duck_rayman_pop.act",
+  "old": "0000000000000001000000010000000000000000",
+  "new": "0000000000000001000000000000000000000000",
+  "what": "bone-set switch off, as on Switch"
+ },
+ {
+  "file": "world/common/shooter/playablecharacter/shootermoskitoray/shootermoskitoray_pop.act",
+  "old": "0000000000000001000000010000000000000000",
+  "new": "0000000000000001000000000000000000000000",
+  "what": "bone-set switch off, as on Switch"
+ },
+ {
+  "file": "world/common/shooter/playablecharacter/shootermoskitoglob/shootermoskitoglob_splintercell.act",
+  "old": "0000000000000001000000010000000000000000",
+  "new": "0000000000000001000000000000000000000000",
+  "what": "bone-set switch off, as on Switch"
+ }
+]

@@ -1,0 +1,24 @@
+# secrets and local data: never commit
+client_secret.*
+.dev.vars
+accounts.json
+scores.json
+profiles/
+*.log
+# build outputs
+*.obj
+*.lib
+*.exp
+*.res
+*.pak
+*.dll
+*.exe
+node_modules/
+.wrangler/
+__pycache__/
+# local backups
+*.bak*
+# work folders of the build
+release/
+rl_downloads/
+RL_Merged_Pack/
