@@ -8,8 +8,8 @@ GameBanana mod** (plus a few small mods of its own), and every resulting file is
 ## Install
 
 Install [Legends Enhanced](https://legends-enhanced.pages.dev) (one Steam launch option, or `version.dll` next to the
-game). At its first start choose **Modpack** (or **Install All**); later, the overlay's **Mods** tab (F1) installs it
-too. It needs no Python or 7-Zip: `version.dll` downloads the signed patch set from this repository's releases,
+game). At its first start choose **Install Modpack**. If you chose "Not now", the overlay's **Ask about mods again**
+(F1 > Options) brings the question back at the next start. It needs no Python or 7-Zip: `version.dll` downloads the signed patch set from this repository's releases,
 fetches the mods from GameBanana, checks every file and installs them into the game's mod library.
 
 - The mods go into `<game>\.rcp_mods`, the same library Rayman Control Panel uses. The original of every file a mod
